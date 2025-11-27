@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>سلة التسوق - Third Wave Brew</title>
+    <link rel="stylesheet" href="css/style.css"> 
+    <style>
+       
+        #cart-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-bottom: 30px;
+        }
+        #cart-table th, #cart-table td {
+            padding: 15px;
+            text-align: right;
+            border-bottom: 1px solid #ddd;
+        }
+        #cart-summary {
+            background-color: #fff;
+            padding: 25px;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+        }
+        #cart-summary div {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 10px;
+        }
+    </style>
+</head>
+<body>
+
+    <header id="main-header">
+        <div class="container">
+            <h1 id="logo">Third Wave Brew</h1>
+            <nav id="navbar">
+                <ul>
+                    <li><a href="index.html">الرئيسية</a></li>
+                    <li><a href="coffee.html">القهوة المختصة</a></li>
+                    <li><a href="desserts.html">الحلويات</a></li>
+                    <li><a href="brand.html">منتجات البراند</a></li>
+                    <li><a href="cart.html">🛒 سلة التسوق</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section id="cart-section" class="section-padding">
+            <div class="container">
+                <h2 class="section-title">سلة التسوق</h2>
+
+                <table id="cart-table">
+                    <thead>
+                        <tr>
+                            <th>المنتج</th>
+                            <th>الكمية</th>
+                            <th>السعر</th>
+                            <th>الإجمالي</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>بن إثيوبيا سيدامو</td>
+                            <td><input type="number" value="1" min="1" style="width: 60px;"></td>
+                            <td>75.00 ر.س</td>
+                            <td>75.00 ر.س</td>
+                        </tr>
+                        <tr>
+                            <td>تشيز كيك التوت الأزرق</td>
+                            <td><input type="number" value="2" min="1" style="width: 60px;"></td>
+                            <td>64.00 ر.س</td>
+                            <td>128.00 ر.س</td>
+                        </tr>
+                        </tbody>
+                </table>
+                
+                <div style="display: flex; justify-content: flex-end;">
+                    <div style="width: 40%;">
+                        <div id="cart-summary">
+                            <div><span>الإجمالي الفرعي:</span><span>203.00 ر.س</span></div>
+                            <div><span>تكلفة الشحن (شمال الرياض):</span><span>25.00 ر.س</span></div>
+                            
+                            <div style="margin: 15px 0;">
+                                <input type="text" placeholder="أدخل رمز الخصم" style="padding: 10px; width: 60%;">
+                                <button class="btn btn-primary" style="padding: 10px;">تطبيق</button>
+                            </div>
+
+                            <hr style="margin: 15px 0;">
+                            <div style="font-size: 1.5em; font-weight: 700;"><span>الإجمالي النهائي:</span><span>228.00 ر.س</span></div>
+                            
+                            <a href="#" class="btn btn-primary" style="width: 100%; text-align: center; margin-top: 20px;">
+                                الانتقال إلى الدفع
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+    </main>
+
+    <footer id="main-footer">
+        <div class="container">
+            <p>&copy; 2025 Third Wave Brew. جميع الحقوق محفوظة.</p>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
